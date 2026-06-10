@@ -1,0 +1,7 @@
+interface:
+  display_name: "我和小明"
+  short_description: "帮助交易者复盘情绪、识别冲动并建立纪律练习。"
+  default_prompt: "Use $wo-he-xiaoming to help me review a recent trade, identify my 小明, and write a concrete discipline plan."
+
+policy:
+  allow_implicit_invocation: true
